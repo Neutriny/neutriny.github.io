@@ -3,10 +3,6 @@ import sitemap from "@astrojs/sitemap";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "blog.neutriny.dev",
+  site: "https://blog.neutriny.dev",
   integrations: [sitemap()],
-  redirects: {
-    //"/sitemap": "/sitemap.xml",
-    "/index.html": "/",
-  },
 });
